@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Custom scrollbar */
+.scrollbar-custom::-webkit-scrollbar {
+  width: 8px;
+}
+
+.scrollbar-custom::-webkit-scrollbar-track {
+  background: #225ac0;
+}
+
+.scrollbar-custom::-webkit-scrollbar-thumb {
+  background-color: #C2D816;
+  border-radius: 9999px;
+  border: 2px solid #225ac0;
+}
+
+
+@keyframes speckFloat {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-20px) translateX(10px);
+    opacity: 0.3;
+  }
+}
+
+.animate-speck {
+  animation-name: speckFloat;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
+}
+
+.fancy-link-glow:hover {
+  transform: scale(1.04);
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.3),
+    0 0 20px rgba(99, 102, 241, 0.3),
+    inset 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease-in-out;
+}
+
+.drop-shadow-glow {
+  text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
